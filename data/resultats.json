@@ -31327,5 +31327,908 @@
         "temps": "+ 16'12"
       }
     ]
+  },
+  {
+    "id": "res-mwzgx20u-yko3n",
+    "courseId": "southwest-pacific-tour-saison-1",
+    "type": "etape",
+    "etapeNumero": 10,
+    "saison": "saison-1",
+    "classement": [
+      {
+        "place": 1,
+        "coureurId": "ngauamo-semisi",
+        "statut": "classe",
+        "temps": "17'35"
+      },
+      {
+        "place": 2,
+        "coureurId": "wijaya-wahyu",
+        "statut": "classe",
+        "temps": "+ 7"
+      },
+      {
+        "place": 3,
+        "coureurId": "aslam-fahad",
+        "statut": "classe",
+        "temps": "+ 9"
+      },
+      {
+        "place": 4,
+        "coureurId": "lavery-conor",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 5,
+        "coureurId": "padilla-zuniga-wilmer",
+        "statut": "classe",
+        "temps": "+ 15"
+      },
+      {
+        "place": 6,
+        "coureurId": "ioannou-stavros",
+        "statut": "classe",
+        "temps": "St."
+      },
+      {
+        "place": 7,
+        "coureurId": "semeleer-jarchinio",
+        "statut": "classe",
+        "temps": "+ 20"
+      },
+      {
+        "place": 8,
+        "coureurId": "kvammen-sondre",
+        "statut": "classe",
+        "temps": "+ 22"
+      },
+      {
+        "place": 9,
+        "coureurId": "teixeira-pinheiro-bruno",
+        "statut": "classe",
+        "temps": "+ 23"
+      },
+      {
+        "place": 10,
+        "coureurId": "orarinsson-elvar",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 11,
+        "coureurId": "redhead-cassim",
+        "statut": "classe",
+        "temps": "+ 24"
+      },
+      {
+        "place": 12,
+        "coureurId": "abenov-almas",
+        "statut": "classe",
+        "temps": "+ 26"
+      },
+      {
+        "place": 13,
+        "coureurId": "yapi-amara",
+        "statut": "classe",
+        "temps": "+ 28"
+      },
+      {
+        "place": 14,
+        "coureurId": "grunwald-fabian",
+        "statut": "classe",
+        "temps": "+ 31"
+      },
+      {
+        "place": 15,
+        "coureurId": "sagyndykov-sanzhar",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 16,
+        "coureurId": "grimaldi-tommaso",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 17,
+        "coureurId": "ostermann-tobias",
+        "statut": "classe",
+        "temps": "+ 32"
+      },
+      {
+        "place": 18,
+        "coureurId": "stankovic-stefan",
+        "statut": "classe",
+        "temps": "St."
+      },
+      {
+        "place": 19,
+        "coureurId": "magi-kaspar",
+        "statut": "classe",
+        "temps": "+ 33"
+      },
+      {
+        "place": 20,
+        "coureurId": "al-sayed-rashid",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 21,
+        "coureurId": "bondarenko-serhiy",
+        "statut": "classe",
+        "temps": "+ 35"
+      },
+      {
+        "place": 22,
+        "coureurId": "molino-akeem",
+        "statut": "classe",
+        "temps": "+ 37"
+      },
+      {
+        "place": 23,
+        "coureurId": "sabatier-bastien",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 24,
+        "coureurId": "chen-yifan",
+        "statut": "classe",
+        "temps": "+ 38"
+      },
+      {
+        "place": 25,
+        "coureurId": "delana-peni",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 26,
+        "coureurId": "jafarov-elnur",
+        "statut": "classe",
+        "temps": "+ 39"
+      },
+      {
+        "place": 27,
+        "coureurId": "volpi-davide",
+        "statut": "classe",
+        "temps": "+ 42"
+      },
+      {
+        "place": 28,
+        "coureurId": "steenkamp-anton",
+        "statut": "classe",
+        "temps": "+ 43"
+      },
+      {
+        "place": 29,
+        "coureurId": "ashworth-freddie",
+        "statut": "classe",
+        "temps": "+ 45"
+      },
+      {
+        "place": 30,
+        "coureurId": "aguon-marcus",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 31,
+        "coureurId": "de-ridder-bram",
+        "statut": "classe",
+        "temps": "+ 46"
+      },
+      {
+        "place": 32,
+        "coureurId": "pantoja-yeison",
+        "statut": "classe",
+        "temps": "+ 48"
+      },
+      {
+        "place": 33,
+        "coureurId": "sakurai-shunsuke",
+        "statut": "classe",
+        "temps": "+ 52"
+      },
+      {
+        "place": 34,
+        "coureurId": "dimitrov-stoyan",
+        "statut": "classe",
+        "temps": "St."
+      },
+      {
+        "place": 35,
+        "coureurId": "qodirov-dilshod",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 36,
+        "coureurId": "arellano-rodrigo",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 37,
+        "coureurId": "ahouanmenou-desire",
+        "statut": "classe",
+        "temps": "+ 54"
+      },
+      {
+        "place": 38,
+        "coureurId": "danyliuk-andriy",
+        "statut": "classe",
+        "temps": "+ 55"
+      },
+      {
+        "place": 39,
+        "coureurId": "rebelo-nuno",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 40,
+        "coureurId": "hinterleitner-dominik",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 41,
+        "coureurId": "cassar-kurt",
+        "statut": "classe",
+        "temps": "+ 56"
+      },
+      {
+        "place": 42,
+        "coureurId": "yupanqui-chuquilin-yuri",
+        "statut": "classe",
+        "temps": "+ 57"
+      },
+      {
+        "place": 43,
+        "coureurId": "coudert-baptiste",
+        "statut": "classe",
+        "temps": "+ 58"
+      },
+      {
+        "place": 44,
+        "coureurId": "basha-ergys",
+        "statut": "classe",
+        "temps": "+ 59"
+      },
+      {
+        "place": 45,
+        "coureurId": "barreto-diogo",
+        "statut": "classe",
+        "temps": "+ 1'01"
+      },
+      {
+        "place": 46,
+        "coureurId": "sturrup-jaron",
+        "statut": "classe",
+        "temps": "+ 1'04"
+      },
+      {
+        "place": 47,
+        "coureurId": "kaminski-colton",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 48,
+        "coureurId": "beaufort-remi",
+        "statut": "classe",
+        "temps": "+ 1'05"
+      },
+      {
+        "place": 49,
+        "coureurId": "silberie-alexis",
+        "statut": "classe",
+        "temps": "+ 1'07"
+      },
+      {
+        "place": 50,
+        "coureurId": "wiegand-rouven",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 51,
+        "coureurId": "havili-malakai",
+        "statut": "classe",
+        "temps": "+ 1'08"
+      },
+      {
+        "place": 52,
+        "coureurId": "stamatiou-thanasis",
+        "statut": "classe",
+        "temps": "+ 1'12"
+      },
+      {
+        "place": 53,
+        "coureurId": "zeman-marek",
+        "statut": "classe",
+        "temps": "+ 1'17"
+      },
+      {
+        "place": 54,
+        "coureurId": "veldkamp-joost",
+        "statut": "classe",
+        "temps": "+ 1'20"
+      },
+      {
+        "place": 55,
+        "coureurId": "amaya-denilson",
+        "statut": "classe",
+        "temps": "+ 1'21"
+      },
+      {
+        "place": 56,
+        "coureurId": "sterling-javon",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 57,
+        "coureurId": "zbanca-sergiu",
+        "statut": "classe",
+        "temps": "+ 1'23"
+      },
+      {
+        "place": 58,
+        "coureurId": "aponte-ronald",
+        "statut": "classe",
+        "temps": "+ 1'24"
+      },
+      {
+        "place": 59,
+        "coureurId": "kranz-jonas",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 60,
+        "coureurId": "sican-marvin",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 61,
+        "coureurId": "zevallos-renzo",
+        "statut": "classe",
+        "temps": "+ 1'29"
+      },
+      {
+        "place": 62,
+        "coureurId": "delcourt-romain",
+        "statut": "classe",
+        "temps": "+ 1'30"
+      },
+      {
+        "place": 63,
+        "coureurId": "ovalle-camilo",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 64,
+        "coureurId": "tindall-tobias",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 65,
+        "coureurId": "bytyci-ilir",
+        "statut": "classe",
+        "temps": "+ 1'32"
+      },
+      {
+        "place": 66,
+        "coureurId": "regueiro-herrera-raul",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 67,
+        "coureurId": "doornbos-bram",
+        "statut": "classe",
+        "temps": "+ 1'34"
+      },
+      {
+        "place": 68,
+        "coureurId": "bationo-wendkuni",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 69,
+        "coureurId": "ndayisenga-valens",
+        "statut": "classe",
+        "temps": "+ 1'35"
+      },
+      {
+        "place": 70,
+        "coureurId": "piternella-jurgen",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 71,
+        "coureurId": "petrescu-vlad",
+        "statut": "classe",
+        "temps": "+ 1'36"
+      },
+      {
+        "place": 72,
+        "coureurId": "yesenov-ruslan",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 73,
+        "coureurId": "pritchard-iestyn",
+        "statut": "classe",
+        "temps": "+ 1'37"
+      },
+      {
+        "place": 74,
+        "coureurId": "brindle-angus",
+        "statut": "classe",
+        "temps": "+ 1'38"
+      },
+      {
+        "place": 75,
+        "coureurId": "raza-naveed",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 76,
+        "coureurId": "hadjipavlou-petros",
+        "statut": "classe",
+        "temps": "+ 1'39"
+      },
+      {
+        "place": 77,
+        "coureurId": "larranaga-sanz-sergio",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 78,
+        "coureurId": "guarnieri-andrea",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 79,
+        "coureurId": "vrabie-gheorghe",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 80,
+        "coureurId": "peters-delron",
+        "statut": "classe",
+        "temps": "+ 1'40"
+      },
+      {
+        "place": 81,
+        "coureurId": "ekstrom-tobias",
+        "statut": "classe",
+        "temps": "+ 1'41"
+      },
+      {
+        "place": 82,
+        "coureurId": "kazlauskas-arnas",
+        "statut": "classe",
+        "temps": "+ 1'42"
+      },
+      {
+        "place": 83,
+        "coureurId": "gorski-tomasz",
+        "statut": "classe",
+        "temps": "+ 1'43"
+      },
+      {
+        "place": 84,
+        "coureurId": "ferreira-caio",
+        "statut": "classe",
+        "temps": "+ 1'44"
+      },
+      {
+        "place": 85,
+        "coureurId": "insaurralde-zabala-agustin",
+        "statut": "classe",
+        "temps": "+ 1'48"
+      },
+      {
+        "place": 86,
+        "coureurId": "onodera-riku",
+        "statut": "classe",
+        "temps": "+ 1'49"
+      },
+      {
+        "place": 87,
+        "coureurId": "sylvester-lindon",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 88,
+        "coureurId": "kuipers-pim",
+        "statut": "classe",
+        "temps": "+ 1'50"
+      },
+      {
+        "place": 89,
+        "coureurId": "cordero-christian",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 90,
+        "coureurId": "barysenka-yauhen",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 91,
+        "coureurId": "erdogmus-mert",
+        "statut": "classe",
+        "temps": "+ 1'51"
+      },
+      {
+        "place": 92,
+        "coureurId": "samaniego-murillo-anel",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 93,
+        "coureurId": "choi-ki-tae",
+        "statut": "classe",
+        "temps": "+ 1'52"
+      },
+      {
+        "place": 94,
+        "coureurId": "kadric-vedran",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 95,
+        "coureurId": "hopkin-rhys",
+        "statut": "classe",
+        "temps": "+ 1'53"
+      },
+      {
+        "place": 96,
+        "coureurId": "adjei-nana",
+        "statut": "classe",
+        "temps": "+ 1'54"
+      },
+      {
+        "place": 97,
+        "coureurId": "colon-rosado-jhoan",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 98,
+        "coureurId": "ccahuana-jhoel",
+        "statut": "classe",
+        "temps": "+ 1'55"
+      },
+      {
+        "place": 99,
+        "coureurId": "tsai-kuan-lin",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 100,
+        "coureurId": "pinder-deangelo",
+        "statut": "classe",
+        "temps": "+ 1'56"
+      },
+      {
+        "place": 101,
+        "coureurId": "butkus-tomas",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 102,
+        "coureurId": "cabrera-estuardo",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 103,
+        "coureurId": "carvalho-helder",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 104,
+        "coureurId": "hasler-dominik",
+        "statut": "classe",
+        "temps": "+ 1'58"
+      },
+      {
+        "place": 105,
+        "coureurId": "ovelar-nery",
+        "statut": "classe",
+        "temps": "+ 1'59"
+      },
+      {
+        "place": 106,
+        "coureurId": "ngoma-arsene",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 107,
+        "coureurId": "alcantara-ulises",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 108,
+        "coureurId": "antunes-ricardo",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 109,
+        "coureurId": "saar-rasmus",
+        "statut": "classe",
+        "temps": "+ 2'00"
+      },
+      {
+        "place": 110,
+        "coureurId": "bjarnason-baldur",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 111,
+        "coureurId": "veres-zoltan",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 112,
+        "coureurId": "ngauamo-toutai",
+        "statut": "classe",
+        "temps": "+ 2'01"
+      },
+      {
+        "place": 113,
+        "coureurId": "novosel-josip",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 114,
+        "coureurId": "dlamini-katlego",
+        "statut": "classe",
+        "temps": "+ 2'02"
+      },
+      {
+        "place": 115,
+        "coureurId": "alexander-aaron",
+        "statut": "classe",
+        "temps": "+ 2'03"
+      },
+      {
+        "place": 116,
+        "coureurId": "pylypenko-mykyta",
+        "statut": "classe",
+        "temps": "+ 2'05"
+      },
+      {
+        "place": 117,
+        "coureurId": "arnarson-styrmir",
+        "statut": "classe",
+        "temps": "St."
+      },
+      {
+        "place": 118,
+        "coureurId": "liao-ting-yu",
+        "statut": "classe",
+        "temps": "+ 2'07"
+      },
+      {
+        "place": 119,
+        "coureurId": "ismayilov-kamran",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 120,
+        "coureurId": "tomasevic-karlo",
+        "statut": "classe",
+        "temps": "+ 2'09"
+      },
+      {
+        "place": 121,
+        "coureurId": "sartori-vittorio",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 122,
+        "coureurId": "molnar-daniel",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 123,
+        "coureurId": "ehlers-malte",
+        "statut": "classe",
+        "temps": "+ 2'12"
+      },
+      {
+        "place": 124,
+        "coureurId": "fenwick-cole",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 125,
+        "coureurId": "bouzidi-reda",
+        "statut": "classe",
+        "temps": "+ 2'14"
+      },
+      {
+        "place": 126,
+        "coureurId": "van-rensburg-stefan",
+        "statut": "classe",
+        "temps": "St."
+      },
+      {
+        "place": 127,
+        "coureurId": "uhlmann-fabian",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 128,
+        "coureurId": "sanguinetti-nicolas",
+        "statut": "classe",
+        "temps": "+ 2'17"
+      },
+      {
+        "place": 129,
+        "coureurId": "priedes-kristaps",
+        "statut": "classe",
+        "temps": "+ 2'18"
+      },
+      {
+        "place": 130,
+        "coureurId": "steinberger-florian",
+        "statut": "classe",
+        "temps": "+ 2'19"
+      },
+      {
+        "place": 131,
+        "coureurId": "chaudhary-naveen",
+        "statut": "classe",
+        "temps": "+ 2'22"
+      },
+      {
+        "place": 132,
+        "coureurId": "krastins-edgars",
+        "statut": "classe",
+        "temps": "+ 2'24"
+      },
+      {
+        "place": 133,
+        "coureurId": "yusof-khairul",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 134,
+        "coureurId": "thillen-tun",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 135,
+        "coureurId": "xhanari-gentian",
+        "statut": "classe",
+        "temps": "+ 2'26"
+      },
+      {
+        "place": 136,
+        "coureurId": "zenner-yves",
+        "statut": "classe",
+        "temps": "+ 2'29"
+      },
+      {
+        "place": 137,
+        "coureurId": "quispe-elmer",
+        "statut": "classe",
+        "temps": "+ 2'31"
+      },
+      {
+        "place": 138,
+        "coureurId": "koroivueta-waisale",
+        "statut": "classe",
+        "temps": "+ 2'34"
+      },
+      {
+        "place": 139,
+        "coureurId": "narine-anand",
+        "statut": "classe",
+        "temps": "+ 2'35"
+      },
+      {
+        "place": 140,
+        "coureurId": "kondo-daichi",
+        "statut": "classe",
+        "temps": "+ 2'38"
+      },
+      {
+        "place": 141,
+        "coureurId": "bonnaire-sylvain",
+        "statut": "classe",
+        "temps": "s.t."
+      },
+      {
+        "place": 142,
+        "coureurId": "zaldivar-valdespino-yosvani",
+        "statut": "classe",
+        "temps": "+ 2'40"
+      },
+      {
+        "place": 143,
+        "coureurId": "koffi-franck",
+        "statut": "classe",
+        "temps": "+ 2'41"
+      },
+      {
+        "place": 144,
+        "coureurId": "fifita-sitiveni",
+        "statut": "classe",
+        "temps": "+ 2'44"
+      },
+      {
+        "place": 145,
+        "coureurId": "rutherford-connor",
+        "statut": "classe",
+        "temps": "+ 2'45"
+      },
+      {
+        "place": 146,
+        "coureurId": "antonia-rangelo",
+        "statut": "classe",
+        "temps": "+ 2'46"
+      },
+      {
+        "place": 147,
+        "coureurId": "farkas-csaba",
+        "statut": "classe",
+        "temps": "+ 2'47"
+      },
+      {
+        "place": 148,
+        "coureurId": "coffey-brandon",
+        "statut": "classe",
+        "temps": "+ 2'48"
+      },
+      {
+        "place": 149,
+        "coureurId": "sepp-rait",
+        "statut": "classe",
+        "temps": "+ 2'49"
+      }
+    ]
   }
 ]
